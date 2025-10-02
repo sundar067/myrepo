@@ -1,0 +1,15 @@
+1.GitHub account 
+2.Empty Repo.
+3.local system
+       git remote add origin https://github.com/sundar067/myrepo.git
+       git config --global user.name "sundar067"
+       git config --global user.email "singhsundar9167@gmail.com"
+4.git push -u origin master
+   4.1 username?->sundar067
+   4.2 password?->token generate
+
+
+        
+
+
+
